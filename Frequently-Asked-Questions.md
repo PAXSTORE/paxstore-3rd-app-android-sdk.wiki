@@ -1,5 +1,3 @@
-## Frequently Asked Questions
-
 #### How to resolve dependencies conflict?
 
 When have dependencies conflict, the error message may like below:
