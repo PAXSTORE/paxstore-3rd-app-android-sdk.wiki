@@ -1,1 +1,3 @@
-Welcome to the paxstore-3rd-app-android-sdk wiki!
+#Welcome to the PAXSTORE 3rd App Android SDK wiki!
+
+[FAQ](#/guide?docId=7)
