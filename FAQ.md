@@ -51,7 +51,7 @@ The package name is in your project file AndroidManifest.xml -> package="xxx.xxx
           </intent-filter>
     </receiver>
 
-#### 4. Why I push parameter success when test, but failed if the App is pushed from PAXSTORE?
+#### 4. Why I push parameter success when test, but failed when the App is pushed from PAXSTORE?
 Please make sure the App installed in your terminal is the **same** one you upload to PAXSTORE. There are many developers forgot to upload the latest APK to PAXSTORE. And also make sure the **AppKey** and **AppSecret** are correct.
 
 #### 5. When download parameter, return businessCode = "-10" and message = "No params to download"
