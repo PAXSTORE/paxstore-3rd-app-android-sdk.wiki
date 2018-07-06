@@ -24,5 +24,7 @@ The package name is in your project file AndroidManifest.xml -> package="xxx.xxx
     </receiver>
 
 #### Why I push parameter success when test, but failed if the App is pushed from PAXSTORE?
-Please make sure the App installed in your terminal is the same one you upload to PAXSTORE. There are many developers forgot to upload the latest APK to PAXSTORE. And make sure the APP_KEY and APP_SECRET are correct.
+Please make sure the App installed in your terminal is the **same** one you upload to PAXSTORE. There are many developers forgot to upload the latest APK to PAXSTORE. And also make sure the **AppKey** and **AppSecret** are correct.
+
+#### 
 
