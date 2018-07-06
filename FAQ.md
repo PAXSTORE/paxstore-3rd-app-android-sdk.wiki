@@ -29,13 +29,15 @@ Please make sure the App installed in your terminal is the **same** one you uplo
 #### When download parameter, return businessCode = "-10" and message = "No params to download"
 Please check the parameters you passed in below API. 
 
-`StoreSdk.getInstance().paramApi().downloadParamToPath(String packageName, int versionCode, String saveFilePath);`
+    StoreSdk.getInstance().paramApi().downloadParamToPath(String packageName, int versionCode, String saveFilePath);
+
 Make sure the packageName and versionCode is the correct one of your App
 
-#### Attribute conflict
+#### Attribute Conflict
 Error message may like below:
 
-`Manifest merger failed : Attribute application@**allowBackup** value=(false) from AndroidManifest.xml...`
+    Manifest merger failed : Attribute application@**allowBackup** value=(false) from AndroidManifest.xml...
+
 `is also present at [com.pax.market:paxstore-3rd-app-android-sdk:x.xx.xx] AndroidManifest.xml...`
 `Suggestion: add 'tools:replace="android:allowBackup"' to <application> element at AndroidManifest.xml:..`
 
