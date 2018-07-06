@@ -27,17 +27,17 @@ When attribute conflict occur, the error message may like below:
 
 **Solution:**
 
-*  1. Add **xmlns:tools="http\://schemas.android.com/tools"** in your manifest header
+* Add **xmlns:tools="http\://schemas.android.com/tools"** in your manifest header
 
-      <manifest xmlns:android="http://schemas.android.com/apk/res/android"
-          package="com.yourpackage"
-          xmlns:tools="http://schemas.android.com/tools">
+    <manifest xmlns:android="http://schemas.android.com/apk/res/android"
+        package="com.yourpackage"
+        xmlns:tools="http://schemas.android.com/tools">
 
-*  2. Add **tools:replace = "the confilct attribute"** to your application tag:
+* Add **tools:replace = "the confilct attribute"** to your application tag:
 
-      <application
-          ...
-          tools:replace="allowBackup"/>
+    <application
+        ...
+        tools:replace="allowBackup"/>
 
 #### 3. When use download parameters API, app client broadcast receiver can't receive download broadcast.
 
