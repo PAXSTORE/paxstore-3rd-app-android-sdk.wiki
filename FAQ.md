@@ -38,7 +38,7 @@ Make sure the packageName and versionCode is the correct one of your App
 
 Error message may like below:
 
-    Manifest merger failed : Attribute application@**allowBackup** value=(false) from 
+    Manifest merger failed : Attribute application@allowBackup value=(false) from 
     AndroidManifest.xml...
     is also present at [com.pax.market:paxstore-3rd-app-android-sdk:x.xx.xx] 
     AndroidManifest.xml...
@@ -46,12 +46,14 @@ Error message may like below:
     at AndroidManifest.xml:..
 
 Solution:
-Add **xmlns:tools="http://schemas.android.com/tools** in your manifest header
+
+Add **xmlns:tools="http://schemas.android.com/tools"** in your manifest header
     <manifest xmlns:android="http://schemas.android.com/apk/res/android"
         package="com.yourpackage"
         xmlns:tools="http://schemas.android.com/tools">
 
 Than add the conflict attribute to your application tag:
+
     <application
         ......
         tools:replace="allowBackup"/>
