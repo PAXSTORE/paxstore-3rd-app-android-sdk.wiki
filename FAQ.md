@@ -35,19 +35,26 @@ Please check the parameters you passed in below API.
 Make sure the packageName and versionCode is the correct one of your App
 
 #### Attribute Conflict
+
 Error message may like below:
 
-    Manifest merger failed : Attribute application@**allowBackup** value=(false) from AndroidManifest.xml...is also present at [com.pax.market:paxstore-3rd-app-android-sdk:x.xx.xx] AndroidManifest.xml...Suggestion: add 'tools:replace="android:allowBackup"' to <application> element at AndroidManifest.xml:..
+    Manifest merger failed : Attribute application@**allowBackup** value=(false) from 
+    AndroidManifest.xml...
+    is also present at [com.pax.market:paxstore-3rd-app-android-sdk:x.xx.xx] 
+    AndroidManifest.xml...
+    Suggestion: add 'tools:replace="android:allowBackup"' to <application> element
+    at AndroidManifest.xml:..
 
-solution:
-Declare your manifest header like this
-<manifest xmlns:android="http://schemas.android.com/apk/res/android"
-    package="com.yourpackage"
-    **xmlns:tools="http://schemas.android.com/tools"**>
+Solution:
+Add **xmlns:tools="http://schemas.android.com/tools** in your manifest header
+    <manifest xmlns:android="http://schemas.android.com/apk/res/android"
+        package="com.yourpackage"
+        xmlns:tools="http://schemas.android.com/tools">
 
-Than add the conflict attribute to your application tag :
-<application
-    tools:replace="allowBackup" ../>
+Than add the conflict attribute to your application tag:
+    <application
+        ......
+        tools:replace="allowBackup"/>
 
 
 
