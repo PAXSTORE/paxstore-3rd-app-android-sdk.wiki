@@ -7,7 +7,7 @@ You can use **exclude()** method to exclude the conflict dependencies by **group
 
 e.g. To exclude 'com.google.code.gson:gson:2.8.5' in SDK, you can use below:
 
-    implementation ('com.pax.market:paxstoresdk:5.02.02'){
+    implementation ('com.pax.market:paxstoresdk:x.xx.xx'){
         exclude group: 'com.google.code.gson', module: 'gson'
     }
 
@@ -53,7 +53,7 @@ Solution:
         package="com.yourpackage"
         xmlns:tools="http://schemas.android.com/tools">
 
-2.Add the conflict attribute to your application tag:
+2.Add **tools:replace = "the confilct attribute"** to your application tag:
 
     <application
         ......
