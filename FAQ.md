@@ -47,12 +47,13 @@ Error message may like below:
 
 Solution:
 
-Add **xmlns:tools="http://schemas.android.com/tools"** in your manifest header
-    <manifest xmlns:android="http://schemas.android.com/apk/res/android"
+1.Add **xmlns:tools="http\://schemas.android.com/tools"** in your manifest header
+
+    <manifest xmlns:android="http\://schemas.android.com/apk/res/android"
         package="com.yourpackage"
         xmlns:tools="http://schemas.android.com/tools">
 
-Than add the conflict attribute to your application tag:
+2.Add the conflict attribute to your application tag:
 
     <application
         ......
