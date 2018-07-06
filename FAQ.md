@@ -1,4 +1,4 @@
-#### How to resolve dependencies conflict?
+#### 1. How to resolve dependencies conflict?
 
 When have dependencies conflict, the error message may like below:
 'Program type already present: xxx.xxx.xxx '
@@ -11,7 +11,7 @@ e.g. To exclude 'com.google.code.gson:gson:2.8.5' in SDK, you can use below:
         exclude group: 'com.google.code.gson', module: 'gson'
     }
 
-#### When use download parameters API, app client broadcast receiver can't receive download broadcast.
+#### 2. When use download parameters API, app client broadcast receiver can't receive download broadcast.
 
 Please make sure you have replaced the right **package name** in your receiver.
 The package name is in your project file AndroidManifest.xml -> package="xxx.xxx.xxx.xxx"
@@ -23,10 +23,10 @@ The package name is in your project file AndroidManifest.xml -> package="xxx.xxx
           </intent-filter>
     </receiver>
 
-#### Why I push parameter success when test, but failed if the App is pushed from PAXSTORE?
+#### 3. Why I push parameter success when test, but failed if the App is pushed from PAXSTORE?
 Please make sure the App installed in your terminal is the **same** one you upload to PAXSTORE. There are many developers forgot to upload the latest APK to PAXSTORE. And also make sure the **AppKey** and **AppSecret** are correct.
 
-#### When download parameter, return businessCode = "-10" and message = "No params to download"
+#### 4. When download parameter, return businessCode = "-10" and message = "No params to download"
 Please check the parameters you passed in below API. 
 
     StoreSdk.getInstance().paramApi().downloadParamToPath(String packageName,
@@ -34,7 +34,7 @@ Please check the parameters you passed in below API.
 
 Make sure the packageName and versionCode is the correct one of your App
 
-#### Attribute Conflict
+#### 5. Attribute Conflict
 
 Error message may like below:
 
