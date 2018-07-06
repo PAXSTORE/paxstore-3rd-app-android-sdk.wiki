@@ -60,7 +60,7 @@ Please check the parameters you passed in below API.
     StoreSdk.getInstance().paramApi().downloadParamToPath(String packageName,
     int versionCode, String saveFilePath);
 
-Make sure the packageName and versionCode is the correct one refer to your App
+Make sure the **packageName** and **versionCode** is the correct one refer to your App
 
 
 
