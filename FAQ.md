@@ -1,9 +1,11 @@
 #### 1. How to resolve dependencies conflict?
 
-When have dependencies conflict, the error message may like below:
-'Program type already present: xxx.xxx.xxx '
+When dependencies conflict occur, the error message may like below:
+
+    Program type already present: xxx.xxx.xxx
 
 **Solution:**
+
 You can use **exclude()** method to exclude the conflict dependencies by **group** or **module** or **both**.
 
 e.g. To exclude 'com.google.code.gson:gson:2.8.5' in SDK, you can use below:
@@ -11,9 +13,10 @@ e.g. To exclude 'com.google.code.gson:gson:2.8.5' in SDK, you can use below:
     implementation ('com.pax.market:paxstoresdk:x.xx.xx'){
         exclude group: 'com.google.code.gson', module: 'gson'
     }
+
 #### 2. How to resolve attribute conflict?
 
-When have dependencies conflict, the error message may like below:
+When attribute conflict occur, the error message may like below:
 
     Manifest merger failed : Attribute application@allowBackup value=(false) from 
     AndroidManifest.xml...
@@ -26,7 +29,7 @@ When have dependencies conflict, the error message may like below:
 
  1. Add **xmlns:tools="http\://schemas.android.com/tools"** in your manifest header
 
-    <manifest xmlns:android="http\://schemas.android.com/apk/res/android"
+    <manifest xmlns:android="http://schemas.android.com/apk/res/android"
         package="com.yourpackage"
         xmlns:tools="http://schemas.android.com/tools">
 
@@ -57,7 +60,7 @@ Please check the parameters you passed in below API.
     StoreSdk.getInstance().paramApi().downloadParamToPath(String packageName,
     int versionCode, String saveFilePath);
 
-Make sure the packageName and versionCode is the correct one of your App
+Make sure the packageName and versionCode is the correct one refer to your App
 
 
 
